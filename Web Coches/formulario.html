@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles/styles.css">
+    <link rel="icon" href="img/favicon.png">
+    <title>Formulario de Compra</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="index.html"><img class="imgNav" src="./img/Sin título.png"></a>
+            <div class="navBotones">
+                <a href="index.html">Landing</a>
+                <a href="catalogo.html">Menu</a>
+                <a href="coches.html">Coches</a>
+            </div>
+            <a href="formulario.html"><button class="boton">Compra Tu Vehiculo</button></a>
+            </div>
+        </nav>
+    </header>
+    <form id="formulario">
+        <section class="formulario">
+
+            <!--Parte formulario información del Vehiculo-->
+            <fieldset class="formulario2 fondoFormulario">
+                <legend>
+                    <h2>Información del Vehiculo</h2>
+                </legend>
+                <br>
+                <label for="Vehiculos">Tipo de Vehiculo</label>
+                <select id="Vehiculos" required>
+                    <option id="nada" selected disabled>Seleccione un Vehiculo</option>
+                    <option id="Berlina" value="Berlina">Berlina</option>
+                    <option id="Familiar" value="Familiar">Familiar</option>
+                    <option id="Coupe" value="Coupe">Coupe</option>
+                    <option id="Monovolumen" value="Monovolumen">Monovolumen</option>
+                    <option id="SUV" value="SUV">SUV</option>
+                    <option id="Cabrio" value="Cabrio">Cabrio</option>
+                    <option id="PickUp" value="Pick Up">Pick Up</option>
+                </select>
+                <label>Manual</label>
+                <input type="radio" name="cambio" value="Manual" required>
+                <label>Automático</label>
+                <input type="radio" name="cambio" value="Automático">
+                <br>
+                <br>
+                <select id="Combustible" required>
+                    <option id="nada" selected disabled>Seleccione el tipo de Combustible</option>
+                    <option id="Gasolina">Gasolina</option>
+                    <option id="Gasoil">Gasoil</option>
+                    <option id="Gas">Gas</option>
+                    <option id="Electrico">Electrico</option>
+                </select>
+                <br>
+                <br>
+                <label for="texto">Modelo: </label>
+                <input class="inputDatos" type="text" name="modelo" id="modelo"
+                    placeholder="Escribe el modelo del vehiculo" pattern="[a-z,A-Z,0-9]{5,20}"
+                    title="Introduce un modelo valido" required>
+                <br>
+                <br>
+                <label for="color">Selecciona el color deseado: </label>
+                <input type="color" required>
+                <br>
+                <br>
+                <label for="color">Selecciona un color de tapiceria:</label>
+                <select name="color" id="color" required>
+                    <option name="color" id="blanco">Blanco ⬜</option>
+                    <option name="color" id="negro">Negro ⬛</option>
+                    <option name="color" id="beige">Beige 🟨</option>
+                    <option name="color" id="verde">Verde 🟩</option>
+                    <option name="color" id="azul">Azul 🟦</option>
+                    <option name="color" id="marron">Marrón 🟫</option>
+                    <option name="color" id="grisClaro">Gris Claro 🔲</option>
+                    <option name="color" id="grisOcuro">Gris Oscuro ⬛</option>
+                </select>
+                <br>
+                <br>
+                <h3>Equipamiento adicional</h3>
+                <input type="checkbox" name="equipamiento" id="alfombrillas">
+                <label for="equipamiento">Alfombrillas</label>
+                <br>
+                <input type="checkbox" name="equipamiento" id="bandejaProtectora">
+                <label for="equipamiento">Bandeja protectora del maletero</label>
+                <br>
+                <input type="checkbox" name="equipamiento" id="colgadorTrajes">
+                <label for="equipamiento">Colgador de trajes para el asiento trasero</label>
+                <br>
+                <input type="checkbox" name="equipamiento" id="reposaBrazosCentral">
+                <label for="equipamiento">Reposabrazos central</label>
+                <br>
+                <input type="checkbox" name="equipamiento" id="ambientadorPino">
+                <label for="equipamiento">Ambientador de pino</label>
+                <br>
+                <br>
+                <section class="cajaTexto">
+                    <h3>Comentarios sobre el nuevo vehículo</h3>
+
+                    <label for="comentarios">Escriba sugerencias adicionales:</label><br>
+                    <textarea id="comentarios" name="comentarios" rows="10" cols="40" maxlength="500" spellcheck="true"
+                        placeholder="Introduce tus comentarios aquí..."></textarea><br><br>
+                </section>
+            </fieldset>
+
+            <!--Parte formulario sobre información del cleinte-->
+            <fieldset class="formulario1 fondoFormulario">
+                <legend>
+                    <h2>Información del Cliente</h2>
+                </legend>
+                <br>
+                <label for="nombre">Nombre y apellidos:</label>
+                <input class="inputDatos" type="text" name="nombre" placeholder="Escribe aquí tu nombre y apellidos"
+                    required>
+                <br>
+                <br>
+                <label for="dni">DNI:</label>
+                <input class="inputDatos" type="text" name="dni" pattern="[0-9]{8}[A-Z]"
+                    placeholder="Escribe aquí tu DNI" required>
+                <br>
+                <br>
+                <label for="teléfono">Teléfono:</label>
+                <input class="inputDatos" type="tel" name="teléfono" pattern="[0-9]{9}"
+                    placeholder="Escribe aquí tu número de telefono" required>
+                <br>
+                <br>
+                <label for="correo electrónico">Correo Electrónico:</label>
+                <input class="inputDatos" type="email" name="email" placeholder="Escribe aquí tu correo electronico"
+                    required>
+                <br>
+                <br>
+                <label for="dirrección de entrega">Dirección de Entrega:</label>
+                <input class="inputDatos" type="text" name="direccion"
+                    placeholder="Escribe aquí tu dirección de entrega" required>
+                <br>
+                <br>
+                <label class="inputDatos" for="fecha y hora de entraga">Fecha y hora preferente de entrega:</label>
+                <input type="datetime-local" name="fecha de entrega" required>
+                <br>
+                <br>
+                <fieldset>
+
+                    <label for="método de pago">Método de pago:</label>
+                    <input type="radio" name="metodoPago" id="contado" value="contado" required>
+                    <label for="contado">Al contado</label>
+                    <input type="radio" name="metodoPago" id="financiado" value="financiado">
+                    <label for="financiado">Financiado</label>
+                    <br>
+                    <br>
+                    <div class="cuotas">
+                        <label for="cuotas">Número de cuotas:</label>
+                        <br>
+                        <input type="range" class="slider" id="cuotas" name="cuotas" min="0" max="3" step="1">
+                        <p>
+                            Opciones: 0 = 3 meses, 1 = 6 meses, 2 = 12 meses, 3 = 24 meses
+                        </p>
+                    </div>
+                </fieldset>
+                <br>
+                <br>
+                <label for="Nºcuenta">Número de cuenta:</label>
+                <input class="inputDatos" type="text" name="Nºcuenta" pattern="[A-Z]{2}[0-9]{10}" required>
+                <br>
+                <br>
+                <fieldset>
+                    <legend>Solicitar financiación:</legend>
+
+                    <input type="file" accept=".pdf" multiple>
+
+                </fieldset>
+
+
+            </fieldset>
+        </section>
+        <section class="terminos">
+            <span class="terminos1">
+                <input type="checkbox" name="terminos" id="publicidad" checked>
+                <label for="publicidad">Deseo recibir información y comunicaciones comerciales sobre nuevos artículos,
+                    promociones y ofertas a mi correo electrónico</label>
+                <br>
+                <br>
+                <input type="checkbox" name="Terminos" id="condiciones" required>
+                <label for="condiciones">Acepto los términos y condiciones de compra</label>
+            </span>
+            <span class="terminos2">
+                <button class="boton">Solicitar Vehiculo</button>
+                <button class="boton" type="reset">Cancelar Solicutud</button>
+            </span>
+        </section>
+    </form>
+    <footer>
+        <p> 2025 Mercedes-Benz Group AG. Todos los derechos reservados.</p>
+
+
+        <p>Aviso legal</p>
+        <p>Política de privacidad</p>
+        <p>Contacto</p>
+
+        <p>Diseñado para la excelencia. Inspirado en el futuro.</p>
+
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,719 @@
+/*Formularios*/
+.formulario {
+    /*Seccion que divide los formularios en 2 columnas*/
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-items: center;
+    gap: 1rem;
+    padding: 6rem;
+    border-radius: 10px;
+}
+
+.formulario1 {
+    order: 1;
+}
+
+legend {
+    /*Estilo para el legend de cada formulario*/
+    position: relative;
+    top: -5px;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+.formulario2 {
+    order: 2;
+}
+
+.fondoFormulario {
+    /*Estilo para el fondo de los formularios*/
+    border: 2px solid #000000;
+    border-radius: 10px;
+    padding: 1rem;
+    background-color: rgba(0, 110, 255, 0.8);
+}
+
+.terminos {
+    /*Seccion que divide el contenedor de terminos y condiciones y los botones*/
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    justify-content: center;
+}
+
+.terminos1 {
+    order: 1;
+    padding: 2rem;
+}
+
+.terminos2 {
+    order: 2;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.cuotas {
+    /* Oculta por defecto el contenedor de cuotas */
+    display: none;
+    margin-top: 10px;
+}
+
+#financiado:checked~.cuotas {
+    display: block;
+    /* Si el radio con id "financiado" está seleccionado, se muestra el contenedor .cuotas*/
+    /*El símbolo ~ selecciona un elemento que es hermano del anterior y que aparece después.*/
+}
+.slider {
+    -webkit-appearance: none;
+    border: 2px solid #000000;
+}
+
+.inputDatos {
+    width: 230px;
+    height: 20px;
+}
+
+.cajaTexto {
+    display: grid;
+    place-content: center;
+}
+
+/*Fin Css para formularios*/
+
+
+
+
+/*Estilos generales para todas las paginas*/
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url('../img/fon.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100%;
+}
+
+header {
+    background-color: #050404;
+    color: #fff;
+    width: 100%;
+}
+
+footer {
+    display: flex;
+    flex-direction: row;
+    gap: 3rem;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.3);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+main {
+    display: grid;
+    grid-template-rows: auto;
+    gap: 1rem;
+    padding: 1rem;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    width: 100%;
+    height: 50%;
+}
+
+article {
+    display: flex;
+    justify-content: center;
+}
+
+h3 {
+    text-decoration: underline;
+    position: relative;
+    left: 5px;
+}
+
+a {
+    text-decoration: none;
+    color: #ffffff;
+}
+
+/*Fin estilos generales*/
+
+/*Estilos para pagina principal*/
+.imgNav {
+    width: 250px;
+    height: 80px;
+}
+
+.navBotones {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+}
+
+
+.barraB {
+    background-color: #fff;
+    border: 1px solid #000;
+    color: #000;
+}
+
+
+.colArriba1 {
+    background-color: rgba(102, 102, 102, 0.5);
+    display: flex;
+    flex: 1;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/*Estilos para el menu desplegable*/
+.desp {
+    position: relative;
+    background-color: #333;
+    border-radius: 10px;
+}
+
+.desp ul {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    padding: 0;
+    margin: 0;
+}
+
+.desp ul li a {
+    font-weight: bold;
+    font-style: italic;
+    justify-content: center;
+    padding: 10px 15px;
+    display: flex;
+}
+
+.desp ul li:hover>a {
+    background-color: #555;
+}
+
+.submenu {
+    position: absolute;
+    top: 100%;
+    left: 0px;
+    gap: 1rem;
+    width: max-content;
+    z-index: 1;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    display: flex;
+    flex-direction: row;
+}
+
+.desp ul li:hover .submenu {
+    opacity: 1;
+    visibility: visible;
+}
+
+/*Fin estilos menu desplegable*/
+
+
+
+.posColAbajo {
+    display: grid;
+    transition: transform 0.3s ease;
+    grid-template-rows: 4fr 1fr 1fr 1fr;
+
+}
+
+.columnas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    padding: 1rem;
+}
+
+.colAbajo1 {
+    grid-column: 1;
+    background-image: url('../img/fondoAbajo1.jpg');
+    background-position: center;
+
+}
+
+.colAbajo2 {
+    grid-column: 2;
+    background-image: url('../img/fondoAbajo2.jpg');
+    background-position: center 75%;
+
+}
+
+.colAbajo3 {
+    grid-column: 3;
+    background-image: url('../img/fondoAbajo3.jpg');
+    background-position: center;
+
+}
+
+.texto1 {
+    grid-row: 2;
+}
+
+.texto2 {
+    grid-row: 3;
+    font-size: 1.5rem;
+}
+
+.colAbajo1:hover,
+.colAbajo2:hover,
+.colAbajo3:hover {
+    transform: scale(1.1);
+}
+
+.textoAbajo {
+    margin: 10px;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+}
+
+.boton {
+    grid-row: 4;
+    width: 150px;
+    height: 50px;
+    margin: 20px;
+    background-color: rgb(0, 110, 255);
+    border-radius: 15px;
+    font-weight: bold;
+
+}
+
+.Arr1Conte {
+    max-width: 600px;
+    color: #fff;
+    justify-content: center;
+}
+
+.Arr1Conte h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.Arr1Conte p {
+    font-size: 1rem;
+    line-height: 1.5;
+    margin-bottom: 2rem;
+}
+
+.subtexto {
+    display: flex;
+    gap: 2rem;
+}
+
+.subtextoPos {
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    display: block;
+}
+
+.subSubtexto {
+    font-size: 1rem;
+    color: rgb(3, 34, 75);
+}
+
+.cochesLista {
+    position: absolute;
+    height: 150px;
+    width: 319px;
+    top: 40px;
+}
+
+.ListaC {
+    background-image: url('../img/escenario.jpg');
+    background-size: contain;
+    background-position: center 70%;
+    padding: 1rem;
+    border-radius: 10px;
+    height: 170px;
+    width: 330px;
+    transition: transform 0.3s ease;
+}
+
+.ListaC:hover {
+    transform: scale(1.1);
+}
+
+/*Fin estilos pagina principal*/
+
+
+/* Estilos para pagina catalogo */
+.colocacion {
+    margin-top: 20px;
+    justify-content: center;
+    align-items: center;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    width: 100%;
+    gap: 100px;
+}
+
+.contenedor2 {
+    border: 0.5px solid gray;
+    background-color: rgb(242, 242, 242);
+
+
+}
+
+/*Fin estilos pagina catalogo*/
+
+
+/*Estilos para pagina coches*/
+.colArriba2 {
+    background-color: rgba(102, 102, 102, 0.5);
+    border: 2px solid #000000;
+    display: flex;
+    flex: 1;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.colAbajoa {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+
+
+    height: 500px;
+}
+
+.filaA1 {
+    position: relative;
+    left: 350px;
+    grid-row: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+    background-color: rgba(102, 102, 102, 0.5);
+    border-radius: 10px;
+    width: 50%;
+}
+
+.filaA2 {
+    grid-row: 2;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-content: center;
+    gap: 20px;
+}
+
+.colAbajo1-1 {
+    grid-column: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgba(102, 102, 102, 0.5);
+    background-position: center;
+    border: 1px solid #000000;
+    border-radius: 10px;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: bold;
+
+
+}
+
+.colAbajo1-2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    grid-column: 2;
+    background-color: rgba(102, 102, 102, 0.5);
+    background-position: center;
+    border: 1px solid #000000;
+    border-radius: 10px;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.colArriba3 {
+    background-color: rgba(102, 102, 102, 0.397);
+    border: 2px solid #000000;
+    width: 450px;
+}
+
+.Arr2Conte {
+    display: grid;
+    grid-template-rows: 3fr 0.5fr;
+    justify-content: center;
+    width: 800px;
+    color: #fff;
+    border: 2px solid #000000;
+
+}
+
+.fila1 {
+    grid-row: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.fila2 {
+    grid-template-columns: 1fr 1fr 1fr;
+    height: 50px;
+    grid-row: 2;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+
+}
+
+.p {
+    position: relative;
+    bottom: 15px;
+}
+
+.CocheInfoArriba {
+    background-color: #000000;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: bold;
+    border: 1px solid #000000;
+    border-radius: 10px;
+}
+
+.col1 {
+    grid-column: 1;
+    width: 290px;
+    height: 50px;
+
+
+}
+
+.col2 {
+    grid-column: 2;
+    width: 220px;
+    height: 50px;
+}
+
+.col3 {
+    width: 220px;
+    height: 50px;
+    grid-column: 3;
+
+}
+
+
+
+.fotocoche {
+    height: 400px;
+    width: 700px;
+
+}
+
+
+
+.img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50px;
+
+}
+
+.titulocoche {
+    top: 10px;
+    font-weight: bold;
+    font-size: 24px;
+    text-align: center;
+    position: relative;
+    color: #ffffff;
+}
+
+.textocoche {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    color: #ffffff;
+    border-radius: 10px;
+    background-color: rgba(102, 102, 102, 0.5);
+    padding: 10px;
+    position: relative;
+    top: 20px;
+    font-size: 20px;
+
+}
+
+.boton2 {
+    color: #ffffff;
+    grid-row: 4;
+    width: 250px;
+    height: 100px;
+    margin: 20px;
+    background-color: rgb(0, 110, 255);
+    border-radius: 15px;
+    font-weight: bold;
+}
+
+/*Fin estilos pagina coches*/
+
+
+
+
+
+/* Media Queries para Responsive */
+@media (max-width: 1024px) {
+    .formulario {
+        grid-template-columns: 1fr;
+        /* Se colocan los 2 formularios en una sola 1 columna */
+        padding: 2rem;
+    }
+
+    .texto {
+        width: 60%;
+        /* Aumentamos el ancho para tablets */
+        font-size: 22px;
+        /* Reducimos un poco el tamaño de la fuente */
+    }
+
+    .colocacion {
+        grid-template-columns: 1fr 1fr;
+        /* Dos columnas */
+        gap: 50px;
+    }
+
+    .texto {
+        top: 500px;
+        left: 50%;
+        transform: translateX(-50%);
+        font-size: 24px;
+    }
+
+    .columnas {
+        grid-template-columns: repeat(2, 1fr);
+        /* 2 columnas en tablet */
+    }
+
+
+    .imgNav {
+        right: 50px;
+        /* Ajusta la posición */
+    }
+
+    .logo {
+        right: 300px;
+        /* Ajusta la posición */
+    }
+
+    .desp ul {
+        flex-direction: column;
+        /* Menú vertical en tablet */
+    }
+
+    .submenu {
+        left: 0;
+        /* Ajusta la posición del submenú */
+    }
+}
+
+@media (max-width: 768px) {
+    .formulario {
+        grid-template-columns: 1fr;
+        /* Se colocan los 2 formularios en una sola 1 columna */
+        padding: 2rem;
+    }
+
+    .texto {
+        width: 80%;
+        /* Aumentamos aún más el ancho para móviles */
+        font-size: 18px;
+        /* Reducimos el tamaño de la fuente para móviles */
+        border-bottom-left-radius: 10px;
+        /* Reducimos el radio del borde */
+        border-bottom-right-radius: 10px;
+        /* Reducimos el radio del borde */
+    }
+
+
+
+    .colocacion {
+        grid-template-columns: 1fr;
+        /* Una sola columna */
+        gap: 20px;
+    }
+
+    .texto {
+        top: 300px;
+        font-size: 20px;
+    }
+
+
+    .columnas {
+        grid-template-columns: 1fr 1fr 1fr;
+        /* 1 columna en móvil */
+    }
+
+    .imgNav {
+        right: 20px;
+        /* Ajusta la posición */
+        width: 150px;
+        /* Reduce el tamaño */
+    }
+
+    .logo {
+        right: 150px;
+        /* Ajusta la posición */
+        font-size: 1rem;
+        /* Reduce el tamaño de la fuente */
+    }
+
+    .colArriba1 {
+        padding: 1rem;
+        /* Reduce el padding */
+    }
+
+    .Arr1Conte h1 {
+        font-size: 2rem;
+        /* Reduce el tamaño de la fuente */
+    }
+
+    .Arr1Conte p {
+        font-size: 0.9rem;
+        /* Reduce el tamaño de la fuente */
+    }
+
+    .cochesLista {
+        position: static;
+        /* Cambia a posición estática */
+        width: 100%;
+        /* Ajusta el ancho */
+    }
+
+    .desp ul {
+        flex-direction: column;
+        /* Menú vertical en tablet */
+    }
+
+    .submenu {
+        left: 0;
+        /* Ajusta la posición del submenú */
+    }
+
+    .ListaC {
+        width: 100%;
+        /* Ajusta el ancho */
+    }
+}
